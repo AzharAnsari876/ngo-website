@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 18px;
+  width: 100%;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.container li {
+  list-style: none;
+  display: inline;
+}
+
+.container li a {
+  text-decoration: none;
+  padding: 14px 20px;
+  font-size: 16px;
+  color: #f2f2f2;
+  display: inline-block;
+  text-align: center;
+  letter-spacing: 1px;
+  transition: all 0.5s ease-in;
+}
+
+.container li a:hover {
+  background-color: crimson;
+}
+.div1 {
+  background-image: url("school-student.jpg");
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+button {
+  width: 300px;
+  height: 50px;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+button:hover {
+  color: darkorange;
+  background-color: white;
+}
+.div2 {
+  background-color: #1d334b;
+  width: 100%;
+}
+.div22 {
+  width: 50%;
+  float: left;
+  background-image: url(a111719-jzxpvdduzg-1548742552.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.div23 {
+  width: 50%;
+  float: left;
+  background-image: url(fixes-reading-blog480-v2.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
